@@ -17,6 +17,6 @@ Explore the LivelyGraph wiki to learn more about the project and how you can get
 - [[About LivelyGraph|About-LivelyGraph]] - Learn more about the purpose and scope of LivelyGraph.
 - [[Features|features]] - Discover the key features of LivelyGraph.
 - [[Usage Scenarios|usage-scenarios]] - Explore potential usage scenarios for personal and business users.
-- [[Installation & Setup|installation-setup]] - Get step-by-step instructions on setting up LivelyGraph.
+- [[Installation & Setup|installation-&-setup]] - Get step-by-step instructions on setting up LivelyGraph.
 
 Join us in creating a powerful data aggregation and query platform that puts users in control of their data. Whether you're a user, contributor, or developer, LivelyGraph offers a solution that meets your needs.
