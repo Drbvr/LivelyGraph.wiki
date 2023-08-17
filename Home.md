@@ -12,6 +12,8 @@ LivelyGraph is an innovative open-source API Aggregator and Data Query Platform,
 
 ## Get Started
 
+For a quick overview of LivelyGraph, its key features, and how to get involved, please refer to the [README](https://github.com/Drbvr/LivelyGraph) in the main repository.
+
 Explore the LivelyGraph wiki to learn more about the project and how you can get started:
 
 - [[About LivelyGraph|About-LivelyGraph]] - Learn more about the purpose and scope of LivelyGraph.
